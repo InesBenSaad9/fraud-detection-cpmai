@@ -1,0 +1,21 @@
+# Secrets - never commit
+.env
+*.env
+secrets*
+ngrok.yml
+
+# Generated artifacts (recreate by running the notebook)
+dashboard_files/
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
